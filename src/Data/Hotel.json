@@ -1,0 +1,165 @@
+[
+  {
+    "id": 1,
+    "name": "Radisson Blu Hotel ",
+    "location": "Bucharest",
+    "rating": 4.7,
+    "reviews": 122,
+    "price": 350,
+    "image": "/Images/hotel1.png",
+    "featured": true,
+    "description": "A luxurious sea-facing hotel in the heart of Maldives. Includes all-day dining, free Wi-Fi, and water activities.",
+    "facilities": [
+      { "name": "Free Wi-Fi", "icon": "wifi" },
+      { "name": "Swimming Pool", "icon": "swimming" },
+      { "name": "Restaurant", "icon": "restaurant" },
+      { "name": "Airport Shuttle", "icon": "bus" },
+      { "name": "Spa & Wellness", "icon": "heart-pulse" }
+    ]
+  },
+
+  {
+    "id": 2,
+    "name": "Hotel Hilton",
+    "location": "Sibiu",
+    "rating": 4.9,
+    "reviews": 87,
+    "price": 420,
+    "image": "/Images/hotel2.png",
+    "featured": true,
+    "description": "Enjoy a peaceful retreat in the Swiss Alps with breathtaking views, cozy chalets, and ski-in/ski-out access.",
+    "facilities": [
+      { "name": "Free Wi-Fi", "icon": "wifi" },
+      { "name": "Ski Access", "icon": "snow" },
+      { "name": "Restaurant", "icon": "restaurant" },
+      { "name": "Fireplace", "icon": "flame" },
+      { "name": "Hot Tub", "icon": "water" }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Hotel International",
+    "location": "Sinaia",
+    "rating": 4.5,
+    "reviews": 233,
+    "price": 280,
+    "image": "/Images/hotel3.png",
+    "featured": false,
+    "description": "Located in the heart of NYC, perfect for business travelers and tourists, with modern amenities and great connectivity.",
+    "facilities": [
+      { "name": "Free Wi-Fi", "icon": "wifi" },
+      { "name": "Gym", "icon": "dumbbell" },
+      { "name": "Bar", "icon": "beer" },
+      { "name": "Conference Room", "icon": "briefcase" },
+      { "name": "Room Service", "icon": "bell" }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Hotel Arena Regia",
+    "location": "Constanța",
+    "rating": 4.6,
+    "reviews": 154,
+    "price": 300,
+    "image": "/Images/hotel4.png",
+    "featured": true,
+    "description": "Perfect for couples, this romantic getaway offers beachfront dining and private villas with pools.",
+    "facilities": [
+      { "name": "Private Pool", "icon": "droplet" },
+      { "name": "Spa Services", "icon": "heart" },
+      { "name": "Beach Access", "icon": "umbrella" },
+      { "name": "Free Breakfast", "icon": "coffee" },
+      { "name": "Free Wi-Fi", "icon": "wifi" }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Yael Luxury Hotel",
+    "location": "Bușteni",
+    "rating": 4.3,
+    "reviews": 199,
+    "price": 390,
+    "image": "/Images/hotel5.png",
+    "featured": false,
+    "description": "A stylish hotel with Arabian architecture, rooftop pools, and desert tour packages.",
+    "facilities": [
+      { "name": "Rooftop Pool", "icon": "water" },
+      { "name": "Desert Safari", "icon": "compass" },
+      { "name": "Restaurant", "icon": "restaurant" },
+      { "name": "Fitness Center", "icon": "dumbbell" },
+      { "name": "Airport Shuttle", "icon": "bus" }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Hotel Valedor Boutique & Spa",
+    "location": "Bușteni",
+    "rating": 4.8,
+    "reviews": 110,
+    "price": 275,
+    "image": "/Images/hotel6.png",
+    "featured": true,
+    "description": "Surrounded by lush gardens and waterfalls, this resort offers eco-friendly rooms and yoga retreats.",
+    "facilities": [
+      { "name": "Eco Rooms", "icon": "leaf" },
+      { "name": "Yoga Classes", "icon": "meditation" },
+      { "name": "Swimming Pool", "icon": "swimming" },
+      { "name": "Free Wi-Fi", "icon": "wifi" },
+      { "name": "Spa & Wellness", "icon": "heart-pulse" }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Astoria Grand Hotel",
+    "location": "Oradea",
+    "rating": 4.4,
+    "reviews": 142,
+    "price": 310,
+    "image": "/Images/hotel7.png",
+    "featured": false,
+    "description": "Enjoy panoramic lake views, modern design, and warm service in the adventure capital of New Zealand.",
+    "facilities": [
+      { "name": "Lake View", "icon": "eye" },
+      { "name": "Free Parking", "icon": "car" },
+      { "name": "Breakfast Included", "icon": "coffee" },
+      { "name": "Mini Bar", "icon": "wine" },
+      { "name": "Free Wi-Fi", "icon": "wifi" }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Impero Hotel",
+    "location": "Oradea",
+    "rating": 4.9,
+    "reviews": 95,
+    "price": 320,
+    "image": "/Images/hotel8.png",
+    "featured": true,
+    "description": "A rustic and cozy cabin tucked away in nature, perfect for wildlife watching and hiking.",
+    "facilities": [
+      { "name": "Fireplace", "icon": "flame" },
+      { "name": "Mountain View", "icon": "mountain" },
+      { "name": "Hiking Trails", "icon": "compass" },
+      { "name": "BBQ Grill", "icon": "grill" },
+      { "name": "Pet Friendly", "icon": "paw" }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Silvana Hotel",
+    "location": "Bușteni",
+    "rating": 4.2,
+    "reviews": 176,
+    "price": 450,
+    "image": "/Images/hotel9.png",
+    "featured": false,
+    "description": "Stay in a renovated 19th-century palace with grand ballrooms, chandeliers, and classical elegance.",
+    "facilities": [
+      { "name": "Historic Rooms", "icon": "building" },
+      { "name": "Piano Bar", "icon": "music" },
+      { "name": "Concierge", "icon": "user" },
+      { "name": "Free Breakfast", "icon": "coffee" },
+      { "name": "Wi-Fi", "icon": "wifi" }
+    ]
+  }
+]

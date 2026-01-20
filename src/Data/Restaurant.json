@@ -1,0 +1,101 @@
+[
+  {
+    "id": 10,
+    "title": "Piața9",
+    "location": "Oradea",
+    "price": 95,
+    "oldPrice": 120,
+    "rating": 4.7,
+    "reviews": 20,
+    "tag": "Popular",
+    "image": "/Images/restaurent1.png"
+  },
+  {
+    "id": 11,
+    "title": "Noo'vo Resto Lounge",
+    "location": "Oradea",
+    "price": 150,
+    "oldPrice": 200,
+    "rating": 4.9,
+    "reviews": 50,
+    "tag": "New",
+    "image": "/Images/restaurent2.png"
+  },
+  {
+    "id": 12,
+    "title": "The Dripper",
+    "location": "Brașov",
+    "price": 110,
+    "oldPrice": 130,
+    "rating": 4.8,
+    "reviews": 35,
+    "tag": "Featured",
+    "image": "/Images/restaurent3.png"
+  },
+  {
+    "id": 13,
+    "title": "Crama Sibiul Vechi",
+    "location": "Sibiu",
+    "price": 175,
+    "oldPrice": 220,
+    "rating": 4.6,
+    "reviews": 18,
+    "tag": "Trending",
+    "image": "/Images/restaurent4.png"
+  },
+  {
+    "id": 14,
+    "title": "Reyna Restaurant",
+    "location": "Constanța",
+    "price": 85,
+    "oldPrice": 100,
+    "rating": 4.5,
+    "reviews": 25,
+    "tag": "Cozy",
+    "image": "/Images/restaurent5.png"
+  },
+  {
+    "id": 15,
+    "title": "Ametyst Sky Bar",
+    "location": "Bucharest",
+    "price": 120,
+    "oldPrice": 140,
+    "rating": 4.8,
+    "reviews": 30,
+    "tag": "Recommended",
+    "image": "/Images/restaurent6.png"
+  },
+  {
+    "id": 16,
+    "title": "Naive Bar",
+    "location": "Bucharest",
+    "price": 105,
+    "oldPrice": 125,
+    "rating": 4.4,
+    "reviews": 22,
+    "tag": "Friendly",
+    "image": "/Images/restaurent7.png"
+  },
+  {
+    "id": 17,
+    "title": "Le Bab Downtown",
+    "location": "Bucharest",
+    "price": 210,
+    "oldPrice": 250,
+    "rating": 4.9,
+    "reviews": 40,
+    "tag": "Luxury",
+    "image": "/Images/restaurent8.png"
+  },
+  {
+    "id": 18,
+    "title": "Sagakura Victoriei Restaurant",
+    "location": "Bucharest",
+    "price": 195,
+    "oldPrice": 230,
+    "rating": 4.7,
+    "reviews": 28,
+    "tag": "Luxury",
+    "image": "/Images/restaurent9.png"
+  }
+]
